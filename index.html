@@ -1,20 +1,66 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Melody Made of You</title><style>
-*{box-sizing:border-box}body{margin:0;background:#0b0c10;color:#eee;font-family:Georgia,serif}nav{position:sticky;top:0;background:#0b0c10ee;padding:14px;text-align:center;border-bottom:1px solid #333;z-index:3}nav a{color:#cbd0da;text-decoration:none;font:10px Arial;letter-spacing:1px;margin:0 8px}section,.hero{max-width:950px;margin:auto;padding:65px 18px}.hero{min-height:85vh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse,#272b35,#0b0c10)}.eyebrow{font:10px Arial;letter-spacing:3px;color:#aeb5c3;text-transform:uppercase}h1{font-size:clamp(45px,10vw,90px);font-weight:normal;background:linear-gradient(120deg,#fff,#9da5b5);color:transparent;background-clip:text}h2{text-align:center;font-size:clamp(28px,5vw,44px);font-weight:normal}p{color:#c6c9d0;line-height:1.8}.sub{text-align:center;font:11px Arial;letter-spacing:1px;color:#8b919e}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.env{background:#191c23;color:#e0e3e9;border:1px solid #424753;padding:16px 8px;min-height:100px;cursor:pointer}.env:hover{border-color:#c5cad4;transform:translateY(-2px)}.env small{display:block;color:#9ca3b1;margin-bottom:9px;font:10px Arial}.panel{background:#171920;border:1px solid #333;padding:25px}.modal{display:none;position:fixed;inset:0;background:#050609ed;z-index:8;place-items:center;padding:18px}.modal.open{display:grid}.letter{width:min(600px,100%);max-height:85vh;overflow:auto;background:#171920;border:1px solid #777;padding:25px}.letter p{white-space:pre-line}.close{float:right;background:transparent;color:#eee;border:1px solid #777;padding:8px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.frame{aspect-ratio:3/4;background:#191c23;border:1px solid #3b3f48;display:grid;place-items:center;text-align:center;color:#a5abb6;font:11px Arial;overflow:hidden}.frame img{width:100%;height:100%;object-fit:cover}.upload{display:block;margin:20px auto;color:#ddd}.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.quote{padding:22px;border:1px solid #333;background:#15171d;font-style:italic;text-align:center;color:#d7dae1}.quote small{display:block;color:#9da4b2;margin-top:12px}.timeline{max-width:600px;margin:25px auto;border-left:1px solid #8c929f;padding-left:25px}.event{margin:0 0 25px;position:relative}.event:before{content:"✦";position:absolute;left:-33px;color:#d3d7df;background:#0b0c10}.event small{color:#aeb5c3;font:10px Arial;letter-spacing:2px}.tutorial{display:flex;justify-content:space-between;gap:10px;padding:16px 0;border-bottom:1px solid #333}.tutorial a{color:#d8dce4;border:1px solid #777;padding:8px;border-radius:20px;font:10px Arial;text-decoration:none}.btn{border:1px solid #aab0bc;background:transparent;color:#eee;border-radius:25px;padding:12px 20px;font:10px Arial;letter-spacing:2px}.footer{text-align:center;color:#7d8491;padding:30px}@media(max-width:600px){.grid{grid-template-columns:repeat(3,1fr)}.gallery,.quotes{grid-template-columns:repeat(2,1fr)}nav a{margin:0 4px}}
-</style></head><body>
-<nav><a href="#letters">22 LETTERS</a><a href="#gallery">GALLERY</a><a href="#quotes">QUOTES</a><a href="#story">OUR STORY</a><a href="#guitar">GUITAR</a></nav>
-<header class="hero"><div><div class="eyebrow">✦ a birthday gift made of love & music ✦</div><h1>A Melody<br><i>Made of You</i> ♡</h1><p>To my Baby — my favourite person, my sweetest song, and the one I would choose in every lifetime.</p><a href="#letters"><button class="btn">OPEN YOUR LITTLE WORLD ↓</button></a></div></header>
-<section id="letters"><div class="eyebrow" style="text-align:center">22 little pieces of my heart</div><h2>Letters to my Baby</h2><p class="sub">Tap an envelope to open a letter.</p><div class="grid" id="letterGrid"></div></section>
-<div class="modal" id="modal"><div class="letter"><button class="close" id="close">CLOSE ✕</button><div class="eyebrow">a note from your girl ♡</div><h2 id="lt"></h2><p id="lb"></p></div></div>
-<section id="gallery"><div class="eyebrow" style="text-align:center">snapshots i keep close</div><h2>Our little gallery</h2><p class="sub">Select your photos. For the live website, place image files alongside the website and add them into the gallery markup.</p><div class="gallery" id="photos"><div class="frame">Our favourite picture ♡</div><div class="frame">A memory I replay</div><div class="frame">My favourite smile</div><div class="frame">Us being us</div><div class="frame">Our adventure</div><div class="frame">More memories to come</div></div><input class="upload" type="file" accept="image/*" multiple id="upload"></section>
-<section id="quotes"><div class="eyebrow" style="text-align:center">in between the songs</div><h2>Little things I believe</h2><div class="quotes"><div class="quote">“You feel like my favourite song — I never get tired of you.”<small>♡</small></div><div class="quote">“If love had a sound, it would be you.”<small>♡</small></div><div class="quote">“Somewhere between every note, I find you.”<small>♡</small></div><div class="quote">“My heart has always known your melody.”<small>♡</small></div><div class="quote">“You make the ordinary feel like magic.”<small>♡</small></div><div class="quote">“The best part of every day is getting to love you.”<small>♡</small></div></div></section>
-<section id="story"><div class="eyebrow" style="text-align:center">track one: us</div><h2>Our story, so far</h2><p class="sub">Swap the placeholders with your dates and memories.</p><div class="timeline"><div class="event"><small>[OUR DATE]</small><h3>The day our song began</h3><p>The first chapter of a story I’m so grateful to be in.</p></div><div class="event"><small>[OUR DATE]</small><h3>When you became my person</h3><p>A little moment that made my heart feel at home.</p></div><div class="event"><small>[OUR DATE]</small><h3>A memory on repeat</h3><p>One of those days I wish I could bottle up forever.</p></div><div class="event"><small>DECEMBER 2026</small><h3>Your birthday</h3><p>Celebrating you, and all the melodies still ahead.</p></div></div></section>
-<section id="guitar"><div class="eyebrow" style="text-align:center">for your next rockstar era</div><h2>Your guitar corner 🎸</h2><p class="sub">These open YouTube search results; replace with exact tutorial URLs you prefer.</p><div class="panel"><div class="tutorial"><strong>Electric guitar beginner basics</strong><a target="_blank" href="https://www.youtube.com/results?search_query=electric+guitar+beginner+lesson">WATCH ↗</a></div><div class="tutorial"><strong>First chords & chord changes</strong><a target="_blank" href="https://www.youtube.com/results?search_query=electric+guitar+beginner+chords">WATCH ↗</a></div><div class="tutorial"><strong>Easy beginner riffs</strong><a target="_blank" href="https://www.youtube.com/results?search_query=easy+electric+guitar+riffs+beginner">WATCH ↗</a></div><div class="tutorial"><strong>Guitar amp setup</strong><a target="_blank" href="https://www.youtube.com/results?search_query=beginner+electric+guitar+amp+setup">WATCH ↗</a></div><div class="tutorial"><strong>Beginner practice routine</strong><a target="_blank" href="https://www.youtube.com/results?search_query=beginner+electric+guitar+practice+routine">WATCH ↗</a></div></div></section>
-<section><div class="panel" style="text-align:center"><div class="eyebrow">the sweetest encore</div><h2>One last thing, Baby…</h2><p>Whatever songs you learn, whatever stages you dream of standing on, I’ll be right here — your biggest fan, your soft place to land, and the girl who loves you endlessly.</p><div style="font-size:35px">♡</div><p>Happy birthday, my love. Always yours.</p></div></section><div class="footer">made with love, in every note ♡</div>
-<script>
-const letters=[
-["Happy Birthday, Baby","Happy birthday, my love. If I could give you one thing, it would be the chance to see yourself through my eyes. You are so loved, so special, and so deserving of every beautiful thing. I hope this year brings joy, courage, music, and dreams coming true. I’ll always be cheering for you. I love you endlessly. ♡"],
-["When You Need a Reminder","You are enough, capable, and loved more than you know. I believe in you, always."],["My Favourite Person","Out of all the people in this big world, somehow I get to love you. That will never stop feeling special."],["A Little Thank You","Thank you for the little things, the patience, laughter, and moments you may not realize mean everything."],["Your Smile","Your smile is one of my favourite sights. I hope I get to be a reason behind it."],["Our Ordinary Days","I love the big adventures, but ordinary days with you feel quietly magical."],["When I Miss You","I collect little memories of us and replay them like my favourite song."],["You Make Me Feel","You make me feel cared for, understood, and lucky. I hope I give you that warmth back."],["My Favourite Sound","Your voice, your laugh, and the music you’ll make on your guitar are my favourite playlist."],["A Dream I Have","I dream of more silly moments, late conversations, new places, and memories we make together."],["I Believe in You","I believe in your talent, your heart, and the person you’re becoming. Keep going."],["A Tiny Love Note","If this were a song, the chorus would simply be: I love you, I love you, I love you."],["Your Kind Heart","The person you are beneath everything else is precious to me."],["Our Inside Jokes","Some things make no sense to anyone else, and that’s part of what makes them ours."],["You Are My Home","Home can be a person, a feeling, a hug. You have become that feeling for me."],["A Promise","I promise to celebrate your wins and remind you of your worth when you forget."],["For Your Rockstar Era","May your fingers learn every riff you dream of, may your music grow beautiful, and may you always have fun."],["The Little Details","I love the details that make you you — the habits, expressions, thoughts, and tiny things I notice."],["A Memory I Keep","There are moments with you that live rent-free in my heart. Here’s to a thousand more."],["If I Could Wish","I wish you peace, kindness around you, courage in your choices, and so much happiness."],["My Favourite ‘Us’","I love who I am with you, and the little world we keep making together."],["Always, Baby","Whatever birthdays pass, know this: you are deeply loved. You are my favourite melody. Always yours. ♡"]];
-const grid=document.getElementById('letterGrid');letters.forEach((l,i)=>{let b=document.createElement('button');b.className='env';b.innerHTML='<small>LETTER '+String(i+1).padStart(2,'0')+' · ♡</small>'+l[0];b.onclick=()=>{document.getElementById('lt').textContent=l[0];document.getElementById('lb').textContent=l[1];document.getElementById('modal').classList.add('open')};grid.appendChild(b)});
-document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('open');document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')};
-document.getElementById('upload').onchange=e=>[...e.target.files].forEach(file=>{let r=new FileReader();r.onload=ev=>{let f=document.createElement('div');f.className='frame';let im=document.createElement('img');im.src=ev.target.result;im.alt='Our photo';f.appendChild(im);document.getElementById('photos').appendChild(f)};r.readAsDataURL(file)});
-</script></body></html>
+22 LETTERSGALLERYQUOTESOUR STORYGUITAR
+✦ VIP ACCESS • BANGALORE • 03.03.2023 ✦
+You, My Favourite Song ♡
+To my Gundi. My Mimi. My favourite person.
+MARTIN GARRIX • OUR FIRST CHAPTER
+03 · 03 · 2023
+“I came for the music. I found my favourite melody.”
+ADMIT TWO • TICKET TYPE: FOREVER ♡
+▶ PRESS PLAY TO ENTER OUR LITTLE WORLD
+♪ A LOVE STORY IN 22 TRACKS — AND COUNTING ♪
+22 LITTLE PIECES OF MY HEART
+Letters to my Baby
+Tap an envelope to open a letter.
+SNAPSHOTS I KEEP CLOSE
+Our little gallery
+Select your photos. For the live website, place image files alongside the website and add them into the gallery markup.
+Our favourite picture ♡A memory I replayMy favourite smileUs being usOur adventureMore memories to come
+
+IN BETWEEN THE SONGS
+Little things I believe
+“You feel like my favourite song — I never get tired of you.”
+♡
+“If love had a sound, it would be you.”
+♡
+“Somewhere between every note, I find you.”
+♡
+“My heart has always known your melody.”
+♡
+“You make the ordinary feel like magic.”
+♡
+“The best part of every day is getting to love you.”
+♡
+TRACK ONE: US
+Our story, so far
+Swap the placeholders with your dates and memories.
+[OUR DATE]
+The day our song began
+The first chapter of a story I’m so grateful to be in.
+[OUR DATE]
+When you became my person
+A little moment that made my heart feel at home.
+[OUR DATE]
+A memory on repeat
+One of those days I wish I could bottle up forever.
+DECEMBER 2026
+Your birthday
+Celebrating you, and all the melodies still ahead.
+FOR YOUR NEXT ROCKSTAR ERA
+Your guitar corner 🎸
+These open YouTube search results; replace with exact tutorial URLs you prefer.
+Electric guitar beginner basics
+WATCH ↗
+First chords & chord changes
+WATCH ↗
+Easy beginner riffs
+WATCH ↗
+Guitar amp setup
+WATCH ↗
+Beginner practice routine
+WATCH ↗
+THE SWEETEST ENCORE
+One last thing, Baby…
+Whatever songs you learn, whatever stages you dream of standing on, I’ll be right here — your biggest fan, your soft place to land, and the girl who loves you endlessly.
+♡
+Happy birthday, my love. Always yours.
+made with love, in every note ♡
